@@ -180,7 +180,7 @@ export default function LockScreen() {
         className="absolute inset-0 bg-black z-20 flex flex-col items-center pt-12 pb-6"
         onPointerDown={(e) => e.stopPropagation()} // Stop drag propagation so button clicks work easily
       >
-        <SquareLock size={96} strokeWidth={1} className="text-white mb-2" />
+        <SquareLock size={16} strokeWidth={2.2} className="text-white mb-4" />
         <div className="text-white/90 text-[0.95rem] font-medium mb-5">Enter password</div>
         
         {/* Password dots */}
